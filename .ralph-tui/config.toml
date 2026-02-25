@@ -1,0 +1,10 @@
+maxIterations = 1
+iterationDelay = 200
+autoCommit = false
+agent = "codex"
+tracker = "json"
+configVersion = "2.1"
+
+[agentOptions]
+fullAuto = true
+sandbox = "danger-full-access"

@@ -1,0 +1,25 @@
+{
+  "name": "ralph-tui-codex-demo",
+  "description": "Smoke test project",
+  "branchName": "main",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "Create hello file",
+      "description": "Create a file named hello.txt in repo root containing exactly: hello from ralph-tui codex",
+      "acceptanceCriteria": [
+        "File hello.txt exists at repository root",
+        "The file content is exactly: hello from ralph-tui codex"
+      ],
+      "priority": 1,
+      "passes": true,
+      "dependsOn": [],
+      "completionNotes": "Completed by agent"
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-02-25T00:00:00Z",
+    "version": "1.0",
+    "updatedAt": "2026-02-25T09:34:27.357Z"
+  }
+}
